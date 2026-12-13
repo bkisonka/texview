@@ -1,0 +1,6 @@
+build*/
+gradient.png
+*.o
+*.a
+*.so
+core
